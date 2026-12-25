@@ -4,6 +4,6 @@ This is an early HTML page where I practiced building a personal resume-style pa
 
 I made it while learning HTML structure — headings, lists, links, and images — before I knew much CSS, so it is plain on purpose. Some of the content is old now.
 
-To see it, open `index.html` in a browser. Keep the `assets` folder next to it so the photo loads.
+To see it, open `index.html` in a browser. Keep the other files in the same folder so the photo and links work.
 
 Fuad Tafese — github.com/fuad-tafese-dev
